@@ -29,6 +29,7 @@ A short, non-comprehensive list of synchronizing and social media services and p
 - [Caracal](https://caracal.club/) - Also has public rooms
 - [cytu.be](https://cytu.be/) - Also has public rooms
 - [Flickcall](https://www.flickcall.com/) - Browser extension to host a watch party
+- [isLiberty](https://isliberty.org/) - Rooms for watching YouTube, VK Video, Rutube or live TV together in sync, with chat. No sign-up
 - [JQBX](https://www.jqbx.fm/) - Spotify only
 - [Kast](https://kast.gg/)
 - [Kosmi](https://kosmi.io)
